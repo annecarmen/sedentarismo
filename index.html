@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sedentarismo em Jovens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Sedentarismo em Jovens</h1>
+    <p>Conscientização e saúde para jovens</p>
+</header>
+
+<main>
+
+
+    <section class="info-grid">
+
+    <div class="info-card">
+        <h3>🧠 O que é sedentarismo?</h3>
+        <p>
+            Sedentarismo é a ausência ou prática insuficiente de atividade física.
+            Ele não está ligado apenas a não praticar esportes, mas também a
+            passar longos períodos sentado ou deitado.
+        </p>
+    </div>
+
+    <div class="info-card">
+        <h3>⚠️ Por que jovens estão em risco?</h3>
+        <p>
+            O aumento do uso de telas, ensino remoto, trabalho sentado e falta de
+            tempo para exercícios fez com que doenças antes comuns em idosos
+            passassem a atingir jovens.
+        </p>
+    </div>
+
+    <div class="info-card">
+        <h3>❤️ Consequências do sedentarismo</h3>
+        <p>
+            Estudos relacionam o sedentarismo ao aumento de casos de
+            <strong>AVC, infarto fulminante, obesidade, diabetes tipo 2</strong>
+            e transtornos de ansiedade e depressão.
+        </p>
+    </div>
+
+    <div class="info-card">
+    <h3>🏃 Como evitar o sedentarismo?</h3>
+    <p>
+        Pequenas mudanças já fazem diferença: caminhar regularmente,
+        subir escadas, fazer pausas ativas durante o dia e praticar
+        ao menos <strong>60 minutos de atividade física</strong> diária.
+    </p>
+</div>
+
+
+</section>
+
+<section class="dados">
+    <div class="dado">
+        <span>60 min</span>
+        <p>de atividade física diária recomendada pela OMS</p>
+    </div>
+    <div class="dado">
+        <span>+30%</span>
+        <p>de aumento no risco cardiovascular em jovens sedentários</p>
+    </div>
+    <div class="dado">
+        <span>6h+</span>
+        <p>sentado por dia já é considerado fator de risco</p>
+    </div>
+</section>
+
+
+
+    <section id="intro" class="card">
+        <h2><section class="quiz-intro">
+    <h2>🩺 Seu estilo de vida está cuidando da sua saúde?</h2>
+    <p>
+        Responda às perguntas abaixo e descubra como seus hábitos
+        de atividade física e tempo sedentário podem impactar sua saúde
+        hoje e no futuro.
+    </p>
+</section>
+</h2>
+     
+        <button onclick="iniciarQuiz()">Iniciar questionário</button>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" class="card hidden">
+        <div id="progresso">Pergunta 1 de 5</div>
+        <h2 id="pergunta"></h2>
+        <form id="opcoes"></form>
+        <button onclick="proximaPergunta()">Próxima</button>
+    </section>
+
+    <!-- RESULTADO -->
+    <section id="resultadoCard" class="card hidden destaque">
+        <h2>Resultado</h2>
+        <p id="resultado"></p>
+        <button onclick="location.reload()">Refazer questionário</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>Projeto DEV WEB • Conscientização em Saúde</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
